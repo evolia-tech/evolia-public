@@ -12,6 +12,17 @@ $white: #FFFFFF;
 $light-gray: #F5F5F5;
 $text-muted: #A8A5B8;
 
+// --- Couleurs Indigo (Auth & Boutons) ---
+$color-indigo: #6366f1;
+$color-indigo-hover: #4f46e5;
+$btn-submit-bg: $color-indigo;
+$btn-submit-hover: $color-indigo-hover;
+
+// --- Dégradé Carte Team (Page À Propos) ---
+$team-card-bg: $dark-secondary;
+$team-card-gradient: radial-gradient(ellipse at 30% 20%, rgba($accent-green, 0.22) 0%, transparent 65%),
+  radial-gradient(ellipse at 80% 80%, rgba($dark-quaternary, 0.18) 0%, transparent 60%);
+
 // --- Typographie ---
 $font-heading: 'Sora', sans-serif;
 $font-primary: 'Inter', sans-serif;

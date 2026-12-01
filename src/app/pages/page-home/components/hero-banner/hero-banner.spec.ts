@@ -8,7 +8,7 @@ describe('HeroBanner', () => {
   let fixture: ComponentFixture<HeroBanner>;
 
   beforeEach(async () => {
-    const quoteServiceSpy = jasmine.createSpyObj('QuoteService', ['openQuoteForm', 'closeQuoteForm']);
+    const quoteServiceSpy = { openQuoteForm: () => {}, closeQuoteForm: () => {} };
 
     await TestBed.configureTestingModule({
       imports: [HeroBanner],

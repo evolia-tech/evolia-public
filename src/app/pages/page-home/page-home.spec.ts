@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { PageHome } from './page-home';
+import PageHome from './page-home';
 
 describe('PageHome', () => {
   let component: PageHome;

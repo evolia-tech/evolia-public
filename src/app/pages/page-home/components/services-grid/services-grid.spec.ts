@@ -8,7 +8,7 @@ describe('ServicesGrid', () => {
   let fixture: ComponentFixture<ServicesGrid>;
 
   beforeEach(async () => {
-    const quoteServiceSpy = jasmine.createSpyObj('QuoteService', ['openQuoteForm', 'closeQuoteForm']);
+    const quoteServiceSpy = { openQuoteForm: () => {}, closeQuoteForm: () => {} };
 
     await TestBed.configureTestingModule({
       imports: [ServicesGrid],

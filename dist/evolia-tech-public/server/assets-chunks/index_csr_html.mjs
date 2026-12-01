@@ -114,6 +114,6 @@ export default `<!doctype html>
 
 <body ngcm="">
   <app-root></app-root>
-<link rel="modulepreload" href="chunk-IOVZGJZJ.js"><link rel="modulepreload" href="chunk-O3ZYXD2I.js"><link rel="modulepreload" href="chunk-XMTADCPR.js"><link rel="modulepreload" href="chunk-GJTLTZS3.js"><link rel="modulepreload" href="chunk-AQQIZSVH.js"><link rel="modulepreload" href="chunk-PPZQZRI5.js"><link rel="modulepreload" href="chunk-NF2LVCOL.js"><link rel="modulepreload" href="chunk-FAMEKB7S.js"><script src="main-4OEY6VEL.js" type="module"></script></body>
+<link rel="modulepreload" href="chunk-IOVZGJZJ.js"><link rel="modulepreload" href="chunk-O3ZYXD2I.js"><link rel="modulepreload" href="chunk-XMTADCPR.js"><link rel="modulepreload" href="chunk-GJTLTZS3.js"><link rel="modulepreload" href="chunk-AQQIZSVH.js"><link rel="modulepreload" href="chunk-PPZQZRI5.js"><link rel="modulepreload" href="chunk-NF2LVCOL.js"><link rel="modulepreload" href="chunk-FAMEKB7S.js"><script src="main-KJAKLUNQ.js" type="module"></script></body>
 
 </html>`;
