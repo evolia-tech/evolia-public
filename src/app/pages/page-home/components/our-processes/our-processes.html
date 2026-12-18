@@ -1,7 +1,7 @@
 <section class="process-section" id="our-processes">
     <!-- IMAGE BANNIÈRE PLEINE LARGEUR -->
     <div class="process-banner">
-        <img ngSrc="images/processes/client-meeting.webp" fill
+        <img ngSrc="images/home/evolia-tech-meeting-samuel-mandeng.webp" fill
             alt="Réunion et démonstration client avec l'équipe Évolia Tech">
         <div class="process-banner-overlay"></div>
 
@@ -49,9 +49,11 @@
 
                 <!-- MIDDLE: Titre & Description -->
                 <div class="proof-body">
+                    <!--
                     <h3 class="proof-title">Un cadrage clair avant tout engagement</h3>
+                    -->
                     <p class="proof-desc">
-                        Échangez en direct avec notre équipe technique.
+                        Échangez en direct avec notre équipe.
                         Nous définissons ensemble la meilleure stratégie pour votre projet.
                     </p>
                 </div>
@@ -59,7 +61,7 @@
                 <!-- BOTTOM: Action rapide -->
                 <div class="proof-footer">
                     <app-evo-button text="Planifier 30 min d'échange" preset="green" variant="solid" size="md"
-                        icon="faArrowRight" (click)="quoteService.openQuoteForm()">
+                        (click)="quoteService.openQuoteForm()">
                     </app-evo-button>
                 </div>
 
@@ -74,11 +76,13 @@
 
             <!-- COLONNE GAUCHE : Titre + Contexte -->
             <div class="process-header">
-                <h2 class="title" appGsapSplitTextFadeInScrollTrigger [isTextSplit]="true" [duration]="0.8" [delay]="0.1">
+                <h2 class="title" appGsapSplitTextFadeInScrollTrigger [isTextSplit]="true" [duration]="0.8"
+                    [delay]="0.1">
                     La <span>réalité</span> d'une <span>collaboration</span> : comment nous faisons
                     <span>avancer</span> votre <span>projet</span>
                 </h2>
-                <p class="desc" appGsapSplitTextFadeInScrollTrigger [isTextSplit]="false" [duration]="0.8" [delay]="0.35">
+                <p class="desc" appGsapSplitTextFadeInScrollTrigger [isTextSplit]="false" [duration]="0.8"
+                    [delay]="0.35">
                     Un accompagnement en 6 étapes conçu pour que vous sachiez exactement où vous en êtes,
                     à chaque moment de votre projet.
                 </p>

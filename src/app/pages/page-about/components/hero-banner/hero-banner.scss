@@ -73,13 +73,12 @@
     .about-banner-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        180deg,
-        $dark-primary 0%,
-        rgba($dark-primary, 0) 25%,
-        rgba($dark-primary, 0) 70%,
-        $dark-primary 100%
-      );
+      background: linear-gradient(180deg,
+          rgba(black, 0.5) 0%,
+          rgba($dark-primary, 0) 70%,
+          $dark-primary 100%);
+      pointer-events: none;
+      z-index: 1;
       pointer-events: none;
     }
   }

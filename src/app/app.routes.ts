@@ -29,7 +29,7 @@ export const routes: Routes = [
                 redirectTo: 'portfolio',
                 pathMatch: 'full'
             },
-            {
+            /*{
                 path: 'contact',
                 title: 'Contactez-nous | Evolia Tech',
                 loadComponent: () => import('./pages/page-contact/page-contact'),
@@ -39,6 +39,7 @@ export const routes: Routes = [
                     ogImage: 'https://evolia-tech.com/images/og-main.png'
                 }
             },
+            */
             {
                 path: 'about',
                 title: 'À Propos de Nous | Evolia Tech',
